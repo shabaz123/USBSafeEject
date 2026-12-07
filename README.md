@@ -10,7 +10,7 @@ Either build the app (Visual Studio 2026) or click here to download and run the 
 
 Note: You will likely get a warning from the web browser when you install, that it is an unknown application. If you don't trust it (understandable), please inspect the source code and build the app locally.
 
-Using it is a simple three-step process.
+After the app installs, using it is a simple three-step process.
 
 (1) Run the app. Press Refresh if required.
 
