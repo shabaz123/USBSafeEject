@@ -4,7 +4,11 @@ Ever been in a situation where something is preventing Windows from performing a
 
 I have, and got fed up enough to get AI assistance to create an app to solve this.
 
-Either build the app (Visual Studio 2026) or use the pre-built installer:  [USB Safe Eject Installer download](https://github.com/shabaz123/USBSafeEject/releases/download/R1.0.0/UsbSafeEjectSetup.exe)
+Either build the app (Visual Studio 2026) or click here to download and run the the pre-built installer:
+
+[USB Safe Eject Installer download](https://github.com/shabaz123/USBSafeEject/releases/download/R1.0.0/UsbSafeEjectSetup.exe)
+
+Note: You will likely get a warning from the web browser when you install, that it is an unknown application. If you don't trust it (understandable), please inspect the source code and build the app locally.
 
 Using it is a simple three-step process.
 
