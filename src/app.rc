@@ -1,0 +1,4 @@
+#include <winresrc.h>
+#include "resource.h"
+
+IDI_APPICON ICON "app.ico"

@@ -1,0 +1,7 @@
+#include <winresrc.h>
+
+#define IDI_APPICON     101
+#define IDR_PAYLOAD_EXE 201
+
+IDI_APPICON ICON "../src/app.ico"
+IDR_PAYLOAD_EXE RCDATA PAYLOAD_EXE_PATH
